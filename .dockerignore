@@ -1,0 +1,12 @@
+node_modules
+server/node_modules
+dist
+.env
+server/.env
+.git
+.gitignore
+.agents
+.gemini
+README.md
+test_key.js
+server/test_gemini_models.js
